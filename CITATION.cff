@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+date-released: 2026-02-24
+message: "If you use this software, please cite our ICLR 2026 paper."
+authors:
+- family-names: "Wang"
+  given-names: "Xiequn"
+- family-names: "Zhuang"
+  given-names: "Zhan"
+- family-names: "Luo"
+  given-names: "Shengda"
+- family-names: "Zhang"
+  given-names: "Yu"
+title: "MoSA"
+preferred-citation:
+  type: conference-paper
+  title: "MoSA: Mosaic Shared Adaptation of Large Language Models"
+  authors:
+  - family-names: "Wang"
+    given-names: "Xiequn"
+  - family-names: "Zhuang"
+    given-names: "Zhan"
+  - family-names: "Luo"
+    given-names: "Shengda"
+  - family-names: "Zhang"
+    given-names: "Yu"
+  collection-title: "The Fourteenth International Conference on Learning Representations"
+  year: 2026
+  url: "https://openreview.net/forum?id=jg8JIKBAlb"
